@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Road - About</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="./index.html" class="logo">Silver Road</a>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./about.html" class="active">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="./cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+            <a href="./profile.html" class="profile-btn" id="nav-profile-link" style="display: none;">
+                <span id="nav-user-name"></span>
+            </a>
+            <a href="./login.html" class="login-btn" id="nav-login-btn">Login</a>
+            <button class="btn btn-secondary" id="nav-logout-btn" style="display: none;" onclick="handleLogout()">Logout</button>
+        </div>
+    </nav>
+
+    
+    <section class="page-header">
+        <h1>About Us</h1>
+        <p>Learn more about Silver Road</p>
+    </section>
+
+    
+    <section class="about-content">
+        <div class="about-card">
+            <h2>Our Story</h2>
+            <p>Silver Road was founded with a simple mission: to make investing in silver accessible to everyone. We believe that precious metals are an important part of a diversified investment portfolio.</p>
+            <p>We source our silver from trusted refineries around the world, ensuring that every piece meets our high standards for purity and quality.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Promise</h2>
+            <ul class="about-list">
+                <li> 99.9% pure silver guaranteed</li>
+                <li> Competitive prices based on market rates</li>
+                <li> Secure and insured shipping</li>
+                <li> Excellent customer service</li>
+                <li> Easy returns within 14 days</li>
+            </ul>
+        </div>
+
+        <div class="about-card">
+            <h2>Why Silver?</h2>
+            <p>Silver has been valued for thousands of years as both a precious metal and a store of value. Today, it's used in:</p>
+            <ul class="about-list">
+                <li> Investment and wealth preservation</li>
+                <li> Industrial applications</li>
+                <li> Electronics and technology</li>
+                <li> Jewelry and decorative items</li>
+                <li> Medical equipment</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <p>&copy; 2026 Silver Road</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Road - Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="./index.html" class="logo">Silver Road</a>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./shop.html" class="active">Shop</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="./cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+            <a href="./profile.html" class="profile-btn" id="nav-profile-link" style="display: none;">
+                <span id="nav-user-name"></span>
+            </a>
+            <a href="./login.html" class="login-btn" id="nav-login-btn">Login</a>
+            <button class="btn btn-secondary" id="nav-logout-btn" style="display: none;" onclick="handleLogout()">Logout</button>
+        </div>
+    </nav>
+
+    
+    <section class="page-header">
+        <h1>Shop Silver</h1>
+        <p>Browse our collection of premium silver products</p>
+    </section>
+
+    
+    <section class="shop-section">
+        
+        <div class="filters">
+            <h3>Filter by Category</h3>
+            <label><input type="radio" name="category" value="all" checked> All Products</label>
+            <label><input type="radio" name="category" value="bars"> Silver Bars</label>
+            <label><input type="radio" name="category" value="coins"> Silver Coins</label>
+            <label><input type="radio" name="category" value="rounds"> Silver Rounds</label>
+            
+            <h3>Sort By</h3>
+            <select id="sort-select">
+                <option value="name">Name (A-Z)</option>
+                <option value="price-low">Price (Low to High)</option>
+                <option value="price-high">Price (High to Low)</option>
+            </select>
+        </div>
+
+        
+        <div class="products-container">
+            <p class="results-count"><span id="product-count">0</span> products found</p>
+            <div class="product-grid" id="all-products">
+                
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <p>&copy; 2026 Silver Road </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Load all products when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            displayAllProducts();
+            
+            // Filter by category
+            document.querySelectorAll('input[name="category"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    filterProducts(this.value);
+                });
+            });
+            
+            // Sort products
+            document.getElementById('sort-select').addEventListener('change', function() {
+                sortProducts(this.value);
+            });
+        });
+    </script>
+</body>
+</html>

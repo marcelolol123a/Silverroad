@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Road - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="./index.html" class="logo">Silver Road</a>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="./cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+            <a href="./login.html" class="login-btn active">Login</a>
+        </div>
+    </nav>
+
+    
+    <section class="auth-section">
+        <div class="auth-card">
+            <h1>Login</h1>
+            <p>Welcome back! Please login to your account.</p>
+            
+            <form id="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Your password">
+                </div>
+                
+                <button type="submit" class="btn">Login</button>
+            </form>
+            
+            <p class="auth-switch">
+                Don't have an account? <a href="./register.html">Register here</a>
+            </p>
+            
+            <p class="auth-switch">
+                <a href="./admin.html">Admin Login â†’</a>
+            </p>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <p>&copy; 2026 Silver Road</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

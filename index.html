@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Road - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="./index.html" class="logo">Silver Road</a>
+        <ul class="nav-links">
+            <li><a href="./index.html" class="active">Home</a></li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="./cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+            <a href="./profile.html" class="profile-btn" id="nav-profile-link" style="display: none;">
+                <span id="nav-user-name"></span>
+            </a>
+            <a href="./login.html" class="login-btn" id="nav-login-btn">Login</a>
+            <button class="btn btn-secondary" id="nav-logout-btn" style="display: none;" onclick="handleLogout()">Logout</button>
+        </div>
+    </nav>
+
+    
+    <section class="hero">
+        <h1>Welcome to Silver Road</h1>
+        <p>Your trusted source for premium silver bars, coins, and rounds</p>
+        <a href="./shop.html" class="btn">Shop Now</a>
+    </section>
+
+    
+    <section class="featured">
+        <h2>Featured Products</h2>
+        <div class="product-grid" id="featured-products">
+            
+        </div>
+        <a href="./shop.html" class="btn btn-secondary">View All Products</a>
+    </section>
+
+    
+    <section class="features">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Authentic Silver</h3>
+                <p>All products are 99.9% pure silver</p>
+            </div>
+            <div class="feature-card">
+                <h3>Secure Payments</h3>
+                <p>Safe and encrypted transactions</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fast Shipping</h3>
+                <p>Insured delivery to your door</p>
+            </div>
+            <div class="feature-card">
+                <h3>Best Prices</h3>
+                <p>Competitive market rates</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <p>&copy; 2026 Silver Road </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
